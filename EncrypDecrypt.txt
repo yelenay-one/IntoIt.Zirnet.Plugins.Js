@@ -1,0 +1,40 @@
+
+Single server
+Use the steps below for encryption and decryption when there is only one IIS server. The method below uses the default key provider
+
+1.  Run Command Prompt as Administrator!!!!!!!
+להריץ שורה שלמטה
+cd C:\Windows\Microsoft.NET\Framework\v4.0.30319
+
+
+2. Creating an RSA Key Container 
+להריץ שורה שלמטה
+aspnet_regiis -pc "SampleKeys"–exp
+עתיק קוד שלמטה ל
+WEB.CONFIG של connection string:
+
+<configProtectedData>
+   <providers>
+      <add name="SampleProvider" 
+           type="System.Configuration.RsaProtectedConfigurationProvider, System.Configuration, Version=2.0.0.0,
+                 Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a
+                 processorArchitecture=MSIL"
+           keyContainerName="SampleKeys" 
+           useMachineContainer="true" />
+   </providers>
+</configProtectedData>
+
+3. Creating encrypt the connection string in your web.config:
+להריץ שורה שלמטה
+ASPNET_REGIIS -pef "connectionStrings" "D:\intoit\ZirnetRaanana\IntoIt.Zirnet\WebSites\ZirNetExelLoader"  -prov "RsaProtectedConfigurationProvider"
+Open web.config and check if the connection string is encrypted
+
+
+Test the site
+
+
+If you want to decrypt it back, run this command:
+
+ASPNET_REGIIS -pdf "connectionStrings" "D:\intoit\ZirnetRaanana\IntoIt.Zirnet\WebSites\ZirNetExelLoader" 
+
+Open the web.config and check if the connection string is decrypted

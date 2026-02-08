@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="One.Zirnet.Plugin.Herzlia.Finance.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="RehevPool" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">20632403</Value>
+    </Setting>
+    <Setting Name="CostCenter31915" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">31915</Value>
+    </Setting>
+    <Setting Name="RehevBitahon" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">66577902</Value>
+    </Setting>
+    <Setting Name="RehevBitahonNigrar" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">64582102</Value>
+    </Setting>
+    <Setting Name="GL740009" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">740009</Value>
+    </Setting>
+    <Setting Name="GL724230" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">724230</Value>
+    </Setting>
+    <Setting Name="CostCenter10208491" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">10208491</Value>
+    </Setting>
+    <Setting Name="GL726005" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">726005</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
